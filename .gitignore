@@ -1,0 +1,41 @@
+# Compilados y binarios
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Directorios de compilación (Gradle / Maven)
+build/
+target/
+.gradle/
+out/
+bin/
+
+# Excepciones para Wrappers (Permite subir gradlew/mvnw sin problemas)
+!gradle/wrapper/gradle-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Configuración de IDEs (IntelliJ / VS Code / Eclipse)
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Archivos de entorno y credenciales (OBLIGATORIO IGNORAR)
+.env
+*.env
+application-local.properties
+application-dev.properties
+*.local
+
+# Logs del sistema
+*.log
+hs_err_pid*
+replay_pid*
